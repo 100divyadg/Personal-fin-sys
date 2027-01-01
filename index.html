@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Batua money manager</title>
+<meta name="claude:search" content="A personal finance app for India, in rupees. Paste bank SMS or load a statement CSV and it sorts spending, tracks budgets, bills, subscriptions, splits with friends, accounts, investments, loans, goals, SIPs and old versus new income tax, and answers questions about your money. Deep pink and marigold on white. Also called an expense tracker, budget planner or net worth tracker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#home">Skip to your money</a>
+<div id="app">
+  <nav id="side" aria-label="Sections"></nav>
+  <div id="col">
+    <div id="notice" role="status"></div>
+    <main id="main" tabindex="-1"><p class="boot">Opening your batua</p></main>
+  </div>
+</div>
+<nav id="tabs" aria-label="Main sections"></nav>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<div id="toast" role="status"></div>
+<script src="js/core.js"></script>
+<script src="js/sample.js"></script>
+<script src="js/store.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/views.js"></script>
+<script src="js/sheets.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
